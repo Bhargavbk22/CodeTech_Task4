@@ -1,0 +1,41 @@
+movieId,title,genres,releaseYear
+1,Toy Story,Adventure|Animation|Children|Comedy|Fantasy,1995
+2,Jumanji,Adventure|Children|Fantasy,1995
+3,Grumpier Old Men,Comedy|Romance,1995
+4,Waiting to Exhale,Comedy|Drama,1995
+5,Father of the Bride Part II,Comedy,1995
+6,Heat,Action|Crime|Thriller,1995
+7,The Waterboy,Comedy|Sport,1998
+8,Billy Madison,Comedy,1995
+9,Forrest Gump,Drama|Romance|War,1994
+10,The Silence of the Lambs,Crime|Drama|Thriller,1991
+11,Predator,Action|Adventure|Sci-Fi|Thriller,1987
+12,True Lies,Action|Comedy|Thriller,1994
+13,Terminator 2: Judgment Day,Action|Sci-Fi|Thriller,1991
+14,The Matrix,Action|Sci-Fi|Thriller,1999
+15,Inception,Action|Crime|Sci-Fi|Thriller,2010
+16,Interstellar,Adventure|Drama|Sci-Fi,2014
+17,The Dark Knight,Action|Crime|Drama|Thriller,2008
+18,Pulp Fiction,Crime|Drama,1994
+19,Titanic,Drama|Romance,1997
+20,Avatar,Action|Adventure|Sci-Fi,2009
+21,The Avengers,Action|Adventure|Sci-Fi,2012
+22,Iron Man,Action|Adventure|Sci-Fi,2008
+23,Captain America: The First Avenger,Action|Adventure|Sci-Fi,2011
+24,Thor,Action|Adventure|Fantasy|Sci-Fi,2011
+25,The Hobbit: An Unexpected Journey,Adventure|Fantasy,2012
+26,The Lord of the Rings: The Fellowship of the Ring,Adventure|Drama|Fantasy,2001
+27,The Lord of the Rings: The Two Towers,Adventure|Drama|Fantasy,2002
+28,The Lord of the Rings: The Return of the King,Adventure|Drama|Fantasy,2003
+29,Gladiator,Action|Adventure|Drama,2000
+30,Braveheart,Biography|Drama|History|War,1995
+31,The Shawshank Redemption,Drama,1994
+32,The Godfather,Crime|Drama,1972
+33,The Godfather: Part II,Crime|Drama,1974
+34,Parasite,Drama|Thriller,2019
+35,Joker,Crime|Drama|Thriller,2019
+36,1917,Drama|War,2019
+37,Once Upon a Time in Hollywood,Comedy|Drama,2019
+38,Oppenheimer,Biography|Drama|History,2023
+39,The Oppenheimer Trap,Drama|Thriller,2021
+40,Dunkirk,Action|Drama|History|War,2017

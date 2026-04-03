@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  recommendation-api:
+    build: .
+    container_name: recommendation-engine
+    ports:
+      - "8000:8000"
+    environment:
+      - DEBUG=False
+      - ENABLE_CACHE=True
+    volumes:
+      - ./data:/app/data:ro
+      - ./models_saved:/app/models_saved
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
